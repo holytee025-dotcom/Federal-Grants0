@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; text-align:center; background:#0f1724; color:white;}
+.site-header { display:flex; justify-content:space-between; align-items:center; padding:10px 20px; background:#0b1220;}
+.brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:white;}
+.logo { width:40px; height:40px; border-radius:50%;}
+nav a { color:#94a3b8; margin:0 8px; text-decoration:none;}
+nav a.active { color:#7c3aed; font-weight:bold;}
+.hero { padding:40px 20px;}
+.btn { background:linear-gradient(90deg,#7c3aed,#06b6d4); color:white; padding:10px 20px; border:none; border-radius:8px; text-decoration:none;}
+.glow-text { text-shadow: 0 0 10px #7c3aed, 0 0 20px #06b6d4; animation: glow 2s ease-in-out infinite alternate;}
+@keyframes glow { from { text-shadow: 0 0 10px #7c3aed; } to { text-shadow: 0 0 20px #06b6d4; }}
+.amount-box { margin:20px; }
+.wallet { background:rgba(255,255,255,0.05); margin:10px auto; padding:10px; max-width:400px; border-radius:10px;}
+.qr { max-width:150px; margin:10px auto;}
+.note { margin-top:15px; color:#94a3b8;}
+footer { margin-top:40px; padding:10px; font-size:0.9rem; color:#94a3b8;}

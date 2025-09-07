@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YourSite - Home</title>
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="https://trustwallet.com/assets/images/media/assets/TWT.png" alt="Trust Wallet Logo" class="logo">
+      <div>
+        <div class="brand-title">YourSite</div>
+        <div class="brand-subtitle">Clean • Fast • Responsive</div>
+      </div>
+    </a>
+    <nav>
+      <a href="clearance-fee.html">Clearance Fee</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Welcome to YourSite</h1>
+      <p>This is your responsive multi-page site. Click below to learn about clearance fees.</p>
+      <a href="clearance-fee.html" class="btn">Go to Clearance Fee</a>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> YourSite
+  </footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

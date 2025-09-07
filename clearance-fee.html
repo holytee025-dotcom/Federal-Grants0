@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clearance Fee</title>
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="https://trustwallet.com/assets/images/media/assets/TWT.png" alt="Trust Wallet Logo" class="logo">
+      <div>
+        <div class="brand-title">YourSite</div>
+        <div class="brand-subtitle">Clean • Fast • Responsive</div>
+      </div>
+    </a>
+    <nav>
+      <a href="clearance-fee.html" class="active">Clearance Fee</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="glow-text">Clearance Fee</h1>
+    <p class="fee-info">Enter the amount you want to send and click next to choose your payment method.</p>
+    <div class="amount-box">
+      <input type="number" placeholder="Enter amount" id="amount">
+      <button onclick="document.getElementById('wallets').style.display='block'">Next</button>
+    </div>
+
+    <section id="wallets" style="display:none;">
+      <div class="wallet">
+        <h2>Bitcoin</h2>
+        <img src="qr-btc.png" alt="BTC QR Code" class="qr">
+        <p id="btc-address">bc1q036k7urq5pvjq29pep96ds4gftgmwycymnzs48</p>
+        <button onclick="copyText('btc-address')">Copy Address</button>
+      </div>
+
+      <div class="wallet">
+        <h2>USDT (TRC20)</h2>
+        <img src="qr-usdt.png" alt="USDT QR Code" class="qr">
+        <p id="usdt-address">TWuspo2EFsdb551sVaXJjM7yZ3fGiP2UZ5</p>
+        <button onclick="copyText('usdt-address')">Copy Address</button>
+      </div>
+
+      <div class="wallet">
+        <h2>Ethereum</h2>
+        <img src="qr-eth.png" alt="ETH QR Code" class="qr">
+        <p id="eth-address">0xb8DDf6611c7A8a5D726B68F2A5F110BD2B839dAd</p>
+        <button onclick="copyText('eth-address')">Copy Address</button>
+      </div>
+
+      <p class="note">After sending payment, email <a href="mailto:TrustwalletInc83@gmail.com">TrustwalletInc83@gmail.com</a> with your transaction hash for confirmation.</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> YourSite
+  </footer>
+
+  <script>
+    function copyText(id) {
+      const text = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(text);
+      alert('Copied: ' + text);
+    }
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
